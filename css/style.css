@@ -392,6 +392,36 @@ footer {
   }
 }
 
+/* vynucené barvy (vysoký kontrast ve Windows): stíny zmizí, proto okraje a fokus
+   kreslíme přes border a outline se systémovými barvami */
 @media (forced-colors: active) {
-  /* TODO */
+  .site-header {
+    background-image: none;
+    border-bottom: 0.125rem solid CanvasText;
+  }
+
+  .card {
+    border: 0.125rem solid CanvasText;
+    box-shadow: none;
+  }
+
+  /* odkazy v navigaci vypadají jako tlačítka, tak musí mít vidět okraj */
+  .site-header nav a {
+    border: 0.125rem solid LinkText;
+  }
+
+  th,
+  td {
+    border-color: CanvasText;
+  }
+
+  .skip-link {
+    border: 0.125rem solid LinkText;
+  }
+
+  a:focus-visible,
+  .site-header nav a:focus-visible {
+    outline: 0.25rem solid Highlight;
+    outline-offset: 0.125rem;
+  }
 }
