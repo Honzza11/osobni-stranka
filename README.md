@@ -21,4 +21,4 @@ Nasazená verze: *doplním po nasazení na GitHub Pages*
 | Omezený pohyb (`prefers-reduced-motion`) | TODO |
 | Průhlednost (`prefers-reduced-transparency`) | TODO |
 | Vynucené barvy (`forced-colors`) | TODO |
-| Kombinace | TODO |
+| Kombinace (`prefers-color-scheme: dark` and `prefers-contrast: more`) | Při tmavém režimu a vyšším kontrastu zároveň je pozadí čistě černé a text bílý, protože jinak by vyšší kontrast přepnul stránku zpátky do světlých barev. |
