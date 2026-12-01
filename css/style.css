@@ -5,6 +5,7 @@
   --text-slabsi: #4a4a4a;
   --link: #0b57d0;
   --karta: rgba(255, 255, 255, 0.75);
+  --karta-plna: #ffffff;
   --okraj: #c8c8c8;
   --hlavicka-od: #1e3a5f;
   --hlavicka-do: #2f5d8c;
@@ -277,6 +278,7 @@ footer {
     --text-slabsi: #b8b8b8;
     --link: #8ab4f8;
     --karta: rgba(30, 33, 38, 0.75);
+    --karta-plna: #1e2126;
     --okraj: #3a3f47;
     --hlavicka-od: #0f2238;
     --hlavicka-do: #1b3a5c;
@@ -295,6 +297,7 @@ footer {
     --text-slabsi: #333333;
     --link: #003d99;
     --karta: #ffffff;
+    --karta-plna: #ffffff;
     --okraj: #000000;
     --tabulka: #ffffff;
     --tabulka-hlavicka: #e0e0e0;
@@ -339,6 +342,7 @@ footer {
     --text-slabsi: #e0e0e0;
     --link: #a8c7ff;
     --karta: #000000;
+    --karta-plna: #000000;
     --okraj: #ffffff;
     --hlavicka-od: #000000;
     --fokus: #ffd400;
@@ -373,8 +377,19 @@ footer {
   }
 }
 
+/* omezená průhlednost: karty a najetí na odkaz mají plnou barvu, bez rozostření */
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+  :root {
+    --karta: var(--karta-plna);
+  }
+
+  .card {
+    backdrop-filter: none;
+  }
+
+  .site-header nav a:hover {
+    background-color: var(--hlavicka-do);
+  }
 }
 
 @media (forced-colors: active) {

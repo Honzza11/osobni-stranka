@@ -19,6 +19,6 @@ Nasazená verze: *doplním po nasazení na GitHub Pages*
 | Tmavý režim (`prefers-color-scheme`) | Když má uživatel v systému tmavý režim, přepíšou se barevné proměnné v `:root` na tmavé a díky `color-scheme` ztmavnou i posuvníky, aby stránka v noci neoslňovala a text měl pořád dostatečný kontrast. |
 | Vyšší kontrast (`prefers-contrast`) | Text má kontrast aspoň 7:1 (úroveň AAA), okraje jsou silnější, odkazy výrazně podtržené a z hlavičky zmizí přechod, aby stránku dobře přečetli i lidé se slabším zrakem. |
 | Omezený pohyb (`prefers-reduced-motion`) | Vypne se vyjíždění karet, posun odkazů v navigaci při najetí myší i plynulé rolování, protože pohyb může lidem s poruchou rovnováhy způsobit nevolnost. |
-| Průhlednost (`prefers-reduced-transparency`) | TODO |
+| Průhlednost (`prefers-reduced-transparency`) | Poloprůhledné pozadí karet a odkazů se nahradí plnou barvou a zmizí rozostření `backdrop-filter`, protože průhledné vrstvy můžou zhoršit čitelnost textu. |
 | Vynucené barvy (`forced-colors`) | TODO |
 | Kombinace (`prefers-color-scheme: dark` and `prefers-contrast: more`) | Při tmavém režimu a vyšším kontrastu zároveň je pozadí čistě černé a text bílý, protože jinak by vyšší kontrast přepnul stránku zpátky do světlých barev. |
