@@ -17,8 +17,8 @@ Nasazená verze: *doplním po nasazení na GitHub Pages*
 |---|---|
 | Šířka okna (`min-width`) | Základ je pro mobil a od 40em, 60em a 80em se navigace přeskupí do řádku a projekty do více sloupců, aby stránka dobře vypadala na každém displeji bez vodorovného posouvání. |
 | Tmavý režim (`prefers-color-scheme`) | Když má uživatel v systému tmavý režim, přepíšou se barevné proměnné v `:root` na tmavé a díky `color-scheme` ztmavnou i posuvníky, aby stránka v noci neoslňovala a text měl pořád dostatečný kontrast. |
-| Vyšší kontrast (`prefers-contrast`) | TODO |
+| Vyšší kontrast (`prefers-contrast`) | Text má kontrast aspoň 7:1 (úroveň AAA), okraje jsou silnější, odkazy výrazně podtržené a z hlavičky zmizí přechod, aby stránku dobře přečetli i lidé se slabším zrakem. |
 | Omezený pohyb (`prefers-reduced-motion`) | TODO |
 | Průhlednost (`prefers-reduced-transparency`) | TODO |
 | Vynucené barvy (`forced-colors`) | TODO |
-| Kombinace | TODO |
+| Kombinace (`prefers-color-scheme: dark` and `prefers-contrast: more`) | Při tmavém režimu a vyšším kontrastu zároveň je pozadí čistě černé a text bílý, protože jinak by vyšší kontrast přepnul stránku zpátky do světlých barev. |

@@ -280,8 +280,69 @@ footer {
   }
 }
 
+/* vyšší kontrast: text aspoň 7:1 (AAA), výraznější okraje, bez přechodů a stínů */
 @media (prefers-contrast: more) {
-  /* TODO */
+  :root {
+    --pozadi: #ffffff;
+    --text: #000000;
+    --text-slabsi: #333333;
+    --link: #003d99;
+    --karta: #ffffff;
+    --okraj: #000000;
+    --tabulka: #ffffff;
+    --tabulka-hlavicka: #e0e0e0;
+  }
+
+  /* za textem hlavičky jen plná barva, žádný přechod */
+  .site-header {
+    background-image: none;
+  }
+
+  a {
+    text-decoration: underline;
+    text-decoration-thickness: 0.125rem;
+    text-underline-offset: 0.2em;
+  }
+
+  a:focus-visible {
+    outline-width: 0.25rem;
+  }
+
+  .card {
+    border-width: 0.125rem;
+    box-shadow: none;
+  }
+
+  th,
+  td,
+  .site-header nav a {
+    border-width: 0.125rem;
+  }
+
+  footer {
+    border-top-width: 0.125rem;
+  }
+}
+
+/* kombinace: tmavý režim a zároveň vyšší kontrast */
+@media (prefers-color-scheme: dark) and (prefers-contrast: more) {
+  :root {
+    --pozadi: #000000;
+    --text: #ffffff;
+    --text-slabsi: #e0e0e0;
+    --link: #a8c7ff;
+    --karta: #000000;
+    --okraj: #ffffff;
+    --hlavicka-od: #000000;
+    --fokus: #ffd400;
+    --tabulka: #000000;
+    --tabulka-hlavicka: #262626;
+  }
+
+  /* černá hlavička by splynula se stránkou, tak dostane bílý okraj */
+  .site-header {
+    border-bottom: 0.125rem solid var(--okraj);
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
