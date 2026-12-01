@@ -103,6 +103,13 @@ a:focus-visible {
   color: #ffffff;
   border: 0.0625rem solid #ffffff;
   border-radius: 0.25rem;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+/* při najetí myší se odkaz trochu zvedne a zesvětlí */
+.site-header nav a:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+  transform: translateY(-0.125rem);
 }
 
 /* na tmavé hlavičce by růžový fokus nebyl vidět */
