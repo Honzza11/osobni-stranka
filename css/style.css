@@ -80,17 +80,18 @@ a:focus-visible {
   font-size: 2rem;
 }
 
+/* na mobilu jsou odkazy pod sebou přes celou šířku */
 .site-header nav ul {
   list-style: none;
   margin: 1rem 0 0;
   padding: 0;
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
   gap: 0.5rem;
 }
 
 .site-header nav a {
-  display: inline-block;
+  display: block;
   min-height: 2.75rem;
   padding: 0.5rem 0.75rem;
   color: #ffffff;
@@ -185,16 +186,74 @@ footer {
 
 /* ===== Media rules (krok 3) ===== */
 
+/* tablet: navigace v řádku, projekty ve dvou sloupcích */
 @media (min-width: 40em) {
-  /* TODO */
+  .site-header nav ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .projekty-seznam {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  main {
+    padding: 1.5rem;
+  }
 }
 
+/* notebook: hlavička vedle sebe, obsah uprostřed, tři projekty v řádku */
 @media (min-width: 60em) {
-  /* TODO */
+  .site-header {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    column-gap: 2rem;
+    align-items: center;
+    padding: 2rem 3rem;
+  }
+
+  /* navigace vpravo vedle jména a popisu */
+  .site-header nav {
+    grid-column: 2;
+    grid-row: 1 / 3;
+  }
+
+  .site-header nav ul {
+    margin: 0;
+  }
+
+  main {
+    max-width: 60rem;
+    margin: 0 auto;
+  }
+
+  .projekty-seznam {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* fotka v sekci O mně vlevo vedle textu */
+  #o-mne figure {
+    float: left;
+    max-width: 16rem;
+    margin-right: 1.5rem;
+  }
+
+  #o-mne::after {
+    content: "";
+    display: block;
+    clear: both;
+  }
 }
 
+/* velký monitor: širší obsah a trochu větší písmo */
 @media (min-width: 80em) {
-  /* TODO */
+  body {
+    font-size: 1.125rem;
+  }
+
+  main {
+    max-width: 72rem;
+  }
 }
 
 @media (prefers-color-scheme: dark) {
