@@ -377,8 +377,19 @@ footer {
   }
 }
 
+/* omezená průhlednost: karty a najetí na odkaz mají plnou barvu, bez rozostření */
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+  :root {
+    --karta: var(--karta-plna);
+  }
+
+  .card {
+    backdrop-filter: none;
+  }
+
+  .site-header nav a:hover {
+    background-color: var(--hlavicka-do);
+  }
 }
 
 @media (forced-colors: active) {
