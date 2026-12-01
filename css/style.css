@@ -12,6 +12,9 @@
   --tabulka: #ffffff;
   --tabulka-hlavicka: #e4e4de;
   --stin: rgba(0, 0, 0, 0.1);
+
+  /* stránka umí světlé i tmavé schéma (i posuvníky a formuláře) */
+  color-scheme: light dark;
 }
 
 /* ===== Základ ===== */
@@ -259,9 +262,21 @@ footer {
   }
 }
 
+/* tmavý režim: stačí přepsat proměnné, zbytek se přebarví sám */
 @media (prefers-color-scheme: dark) {
   :root {
-    /* TODO */
+    --pozadi: #121417;
+    --text: #e8e8e8;
+    --text-slabsi: #b8b8b8;
+    --link: #8ab4f8;
+    --karta: rgba(30, 33, 38, 0.75);
+    --okraj: #3a3f47;
+    --hlavicka-od: #0f2238;
+    --hlavicka-do: #1b3a5c;
+    --fokus: #ff7ad9;
+    --tabulka: #1b1e23;
+    --tabulka-hlavicka: #262a31;
+    --stin: rgba(0, 0, 0, 0.5);
   }
 }
 
