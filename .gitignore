@@ -1,0 +1,10 @@
+# systémové soubory
+.DS_Store
+Thumbs.db
+
+# nastavení editorů
+.idea/
+.vscode/
+
+# Claude
+.claude/
