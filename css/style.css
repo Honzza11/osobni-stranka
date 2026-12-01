@@ -352,8 +352,25 @@ footer {
   }
 }
 
+/* omezený pohyb: vypnout všechny animace, přechody i plynulé rolování */
 @media (prefers-reduced-motion: reduce) {
-  /* TODO */
+  html {
+    scroll-behavior: auto;
+  }
+
+  /* karty se rovnou ukážou, bez vyjetí */
+  .card {
+    animation: none;
+  }
+
+  /* odkaz v navigaci jen změní barvu, nehýbe se */
+  .site-header nav a {
+    transition: none;
+  }
+
+  .site-header nav a:hover {
+    transform: none;
+  }
 }
 
 @media (prefers-reduced-transparency: reduce) {
