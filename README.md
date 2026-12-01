@@ -15,7 +15,7 @@ Nasazená verze: *doplním po nasazení na GitHub Pages*
 
 | Pravidlo | Co se mění a proč |
 |---|---|
-| Šířka okna (`min-width`) | TODO |
+| Šířka okna (`min-width`) | Základ je pro mobil a od 40em, 60em a 80em se navigace přeskupí do řádku a projekty do více sloupců, aby stránka dobře vypadala na každém displeji bez vodorovného posouvání. |
 | Tmavý režim (`prefers-color-scheme`) | TODO |
 | Vyšší kontrast (`prefers-contrast`) | TODO |
 | Omezený pohyb (`prefers-reduced-motion`) | TODO |
